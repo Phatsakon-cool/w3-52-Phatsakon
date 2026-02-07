@@ -35,6 +35,9 @@ export default function Rankine(){
                     <TouchableOpacity style={styles.Button} onPress={() => router.navigate('/')}>
                         <Text style={{color:"white", fontWeight:"600", fontSize:20}}>กลับหน้าแรก</Text>
                     </TouchableOpacity>
+                    <TouchableOpacity style={{backgroundColor:"black",borderColor:"red",borderWidth:2, marginLeft:380, width:30, height:30}} onPress={() => router.navigate('/T')}>
+                <Text style={{color:"red"}}>???</Text>
+            </TouchableOpacity>
             </View>
         </View>
     )
