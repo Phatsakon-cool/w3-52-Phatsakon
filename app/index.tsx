@@ -13,11 +13,11 @@ export default function App(){
             <Text style={styles.Box}>Navigation</Text>
 
             <TouchableOpacity style={styles.Button} onPress={() => router.navigate('/square')}>
-                <Text style={{color:"white", fontWeight:"600"}}>To Page 2 (Square Calculation)</Text>
+                <Text style={{color:"white", fontWeight:"600"}}>To Page 2 (คำนวณพื้นที่สี่เหลี่ยม)</Text>
             </TouchableOpacity>
             
             <TouchableOpacity style={styles.Button} onPress={() => router.navigate('/rankine')}>
-                <Text style={{color:"white", fontWeight:"600"}}>To Page 3 (Rankine to Celcius Calculation)</Text>
+                <Text style={{color:"white", fontWeight:"600"}}>To Page 3 (คำนวณแรงคินเป็นเซลเซียส)</Text>
             </TouchableOpacity>
         </View>
     )

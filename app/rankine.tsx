@@ -17,22 +17,25 @@ export default function Rankine(){
         <View style={styles.container}>
 
             <Image source={{uri : "https://media1.tenor.com/m/QKb-iziR6eMAAAAd/emoji-meme.gif"}} style={styles.Image}/>
-            <Text style={styles.mainTitle}>คำนวณแรงคินเป็นเซลเซียส</Text>
+            <View style={styles.Box}>
+                <Text style={styles.mainTitle}>คำนวณแรงคินเป็นเซลเซียส</Text>
 
-            <Text>แรงคิน คือ {rank} °Ra, แปรงเป็นเซลเซียสเท่ากับ {cel} °C</Text>
-            <TextInput 
-                style={styles.textInput} 
-                placeholder="กรอกแรงคิน"
-                value={rank.toString()}
-                onChangeText={(w) => setRank(Number(w))}
-            />
-
-                <TouchableOpacity style={styles.Button} onPress={() => calRank()}>
-                    <Text style={{color:"white", fontWeight:"600", fontSize:20}}>คำนวณ</Text>
-                </TouchableOpacity>
-                <TouchableOpacity style={styles.Button} onPress={() => router.navigate('/')}>
-                    <Text style={{color:"white", fontWeight:"600", fontSize:20}}>กลับหน้าแรก</Text>
-                </TouchableOpacity>
+                <Text style={{marginTop:10, marginBottom:10}}>แรงคิน คือ {rank} °Ra, แปรงเป็นเซลเซียสเท่ากับ {cel} °C</Text>
+                <TextInput 
+                    style={styles.textInput} 
+                    placeholder="กรอกแรงคิน"
+                    value={rank.toString()}
+                    onChangeText={(w) => setRank(Number(w))}
+                />
+                
+                    
+                    <TouchableOpacity style={styles.Button} onPress={() => calRank()}>
+                        <Text style={{color:"white", fontWeight:"600", fontSize:20}}>คำนวณ</Text>
+                    </TouchableOpacity>
+                    <TouchableOpacity style={styles.Button} onPress={() => router.navigate('/')}>
+                        <Text style={{color:"white", fontWeight:"600", fontSize:20}}>กลับหน้าแรก</Text>
+                    </TouchableOpacity>
+            </View>
         </View>
     )
 }
@@ -64,9 +67,23 @@ const styles = StyleSheet.create({
         padding:10,
         paddingVertical:15,
         backgroundColor:"green",
-        borderColor:"white",
+        borderColor:"gray",
         borderWidth:3,
         paddingLeft:50,
         paddingRight:50
+    },
+    Box:{
+        marginTop:20,
+        marginBottom:20,
+        justifyContent:"center",
+        alignItems:"center",
+        textAlign:"center",
+        fontSize:20,
+        fontWeight:"600",
+        borderRadius:20,
+        borderWidth:2,
+        width:"80%",
+        padding:20,
+        backgroundColor:"white"
     }
 })
